@@ -1,4 +1,4 @@
-/* ===== Matrix 3D System Design Tokens ===== */
+/* ===== System Design Variables ===== */
 :root {
   --bg-dark: #0A0C10;       
   --bg-card: rgba(28, 32, 38, 0.75); 
@@ -14,7 +14,7 @@
   --body-font: 'Inter', system-ui, -apple-system, sans-serif;
 }
 
-/* ===== Environmental Grid Sheet Foundations ===== */
+/* ===== Base Setup & Reset ===== */
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body.terminal-env {
   background-color: var(--bg-dark);
@@ -25,6 +25,7 @@ body.terminal-env {
   position: relative;
 }
 
+/* Main page backdrop and animated grid */
 body.terminal-env::before {
   content: "";
   position: fixed;
@@ -63,7 +64,7 @@ body.terminal-env::after {
   z-index: 10;
 }
 
-/* ===== Top Header Navigation Decker ===== */
+/* ===== Navigation & Layout Headers ===== */
 .system-grid-header {
   background-color: rgba(6, 8, 10, 0.85);
   backdrop-filter: blur(8px);
@@ -121,7 +122,7 @@ body.terminal-env::after {
   text-shadow: 0 0 8px rgba(74, 222, 128, 0.5);
 }
 
-/* ===== Layout Structuring Blocks ===== */
+/* ===== Layout Structure & Grid Cards ===== */
 #content-mainframe {
   animation: pageFade 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
@@ -140,7 +141,6 @@ body.terminal-env::after {
   .grid-2col { grid-template-columns: 1.2fr 0.8fr; }
 }
 
-/* ===== Cyber-deck Cards ===== */
 .panel-card {
   background-color: var(--bg-card);
   backdrop-filter: blur(12px);
@@ -161,7 +161,7 @@ body.terminal-env::after {
 }
 .subtitle { color: var(--text-slate); margin-bottom: 30px; font-size: 1rem; font-family: var(--mono-font); }
 
-/* Home Matrix Splitting */
+/* Layout containers for profile cards */
 .card-split-container {
   display: flex;
   gap: 20px;
@@ -170,7 +170,7 @@ body.terminal-env::after {
 }
 .info-side { flex: 1; min-width: 240px; }
 
-/* Massive 3D Space Frame Viewport */
+/* Canvas frame box parameters */
 .canvas-viewport-container {
   width: 340px;
   height: 340px;
@@ -184,7 +184,7 @@ body.terminal-env::after {
   box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.6);
 }
 
-/* ===== Restored Original Project Matrix Grids ===== */
+/* ===== Project Cards Display Grid ===== */
 .grid-3col-projects {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -215,7 +215,7 @@ body.terminal-env::after {
 .tag-blue { background: rgba(56,189,248,0.1); color: var(--accent-blue); }
 .tag-amber { background: rgba(249,115,22,0.1); color: var(--accent-amber); }
 
-/* ===== Restored Original Telemetry Logs ===== */
+/* ===== Skill Telemetry Metrics Page ===== */
 .telemetry-layout-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
@@ -236,7 +236,7 @@ body.terminal-env::after {
 .telemetry-card :nth-child(3) .bar-fill { background: var(--accent-blue); }
 .metric-pct { font-size: 0.8rem; color: var(--text-primary); text-align: right; }
 
-/* ===== Console Windows & Terminals ===== */
+/* ===== Terminal Simulator Interface ===== */
 .console-box { background-color: rgba(6, 8, 10, 0.8); border: 1px solid var(--border-slate); border-radius: 6px; overflow: hidden; margin-bottom: 30px; }
 .window-header { background-color: #13171D; padding: 12px 16px; display: flex; align-items: center; gap: 6px; border-bottom: 1px solid var(--border-slate); }
 .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
@@ -255,7 +255,7 @@ body.terminal-env::after {
 .prompt { color: var(--accent-green); }
 #cli-input { background: transparent; border: none; outline: none; color: var(--text-primary); font-family: var(--mono-font); font-size: 0.85rem; flex: 1; }
 
-/* ===== Tables & Controls ===== */
+/* ===== Custom Elements & Form Controls ===== */
 .sys-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
 .sys-table td { padding: 14px 0; border-bottom: 1px solid var(--border-slate); }
 .sys-table tr:last-child td { border-bottom: none; }
@@ -265,7 +265,7 @@ body.terminal-env::after {
 .btn { font-family: var(--mono-font); font-size: 0.9rem; padding: 12px 24px; text-decoration: none; font-weight: bold; border-radius: 4px; transition: all 0.2s; }
 .btn-primary { background-color: var(--accent-green); color: var(--bg-dark); box-shadow: 0 4px 14px rgba(74, 222, 128, 0.3); }
 .btn-primary:hover { background-color: #63f599; transform: translateY(-1px); }
-.btn-secondary { border: 1px solid var(--border-slate); color: var(--text-primary); background-color: rgba(6, 8, 10, 0.3); }
+.btn-secondary { display: block; border: 1px solid var(--border-slate); color: var(--text-primary); background-color: rgba(6, 8, 10, 0.3); cursor: pointer; }
 .btn-secondary:hover { border-color: var(--accent-green); color: var(--accent-green); }
 
 .matrix-footer { display: flex; justify-content: space-between; border-top: 1px solid var(--border-slate); margin-top: 40px; padding: 20px 0; font-family: var(--mono-font); font-size: 0.75rem; color: var(--text-slate); }

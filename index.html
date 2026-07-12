@@ -3,94 +3,77 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>M. Qudaih // Core System Console</title>
+  <title>M. Qudaih // Software Engineer</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="terminal-env">
 
-  <!-- Global Matrix System Header -->
   <div class="system-grid-header">
-    <div class="sys-title">SYS_INIT // MOHAMMED_QUDAIH_PORTFOLIO_V2</div>
-    <div class="sys-status"><span class="pulse"></span> NODE_ONLINE : PORT 8080</div>
+    <div class="sys-title">SYSTEM STATUS // MAIN ENGINE</div>
+    <div class="sys-status"><span class="pulse"></span> ONLINE</div>
   </div>
 
   <div id="wrapper">
-    <!-- Main Navigation Deck -->
     <nav class="matrix-nav">
-      <a href="index.html" class="nav-node active">&gt;_ HOME_BASE</a>
-      <a href="matrix.html" class="nav-node">&gt;_ PROJECT_MATRIX</a>
-      <a href="telemetry.html" class="nav-node">&gt;_ TECH_TELEMETRY</a>
+      <a href="index.html" class="nav-node active">&gt;_ HOME</a>
+      <a href="matrix.html" class="nav-node">&gt;_ PROJECTS</a>
+      <a href="telemetry.html" class="nav-node">&gt;_ SKILLS</a>
     </nav>
 
     <div id="content-mainframe">
-      <!-- Welcome Boot Sequence -->
-      <section class="console-box">
-        <div class="window-header">
-          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-          <span class="window-title">bash -- session_init.sh</span>
-        </div>
-        <div class="window-body" id="boot-log">
-          <p class="log-ln"><span class="ln-sig">[OK]</span> Initializing Full-Stack Environment Framework...</p>
-          <p class="log-ln"><span class="ln-sig">[OK]</span> Loading Android/Mobile Development Modules (Java, Kotlin)...</p>
-          <p class="log-ln"><span class="ln-sig">[OK]</span> Mounting Machine Learning Pipelines (Python, Predictive Models)...</p>
-          <p class="log-ln"><span class="ln-success">[SUCCESS]</span> Host verified: Mohammed Qudaih — Full-Stack Developer.</p>
-        </div>
-      </section>
-
-      <!-- Profile Architecture with Live Hyper-Complex 3D Matrix -->
       <div class="grid-2col">
+        
+        <!-- Left Side: Profile Information & 3D Render -->
         <section class="panel-card">
-          <h2><span style="color: var(--accent-green);">&gt;</span> Identity Matrix</h2>
+          <h2><span style="color: #4ADE80;">&gt;</span> Profile</h2>
+          <p class="subtitle">Software Engineer specializing in modular architectures and data pipeline frameworks.</p>
+          
           <div class="card-split-container">
             <div class="info-side">
               <table class="sys-table">
-                <tr><td><strong>OPERATOR:</strong></td><td>Mohammed Qudaih</td></tr>
-                <tr><td><strong>ROLE:</strong></td><td>CS Graduate / Mobile & ML Software Engineer</td></tr>
-                <tr><td><strong>LOCATION:</strong></td><td>West Bloomfield, MI // Oakland University</td></tr>
-                <tr><td><strong>UPLINKS:</strong></td><td>
-                  <a href="mailto:Qudaih@oakland.edu" class="inline-link">Email</a> // 
-                  <a href="https://www.linkedin.com/in/mohammed-qudaih-41b363401" target="_blank" rel="noopener noreferrer" class="inline-link">LinkedIn</a>
-                </td></tr>
+                <tbody>
+                  <tr><td>NAME:</td><td>M. Qudaih</td></tr>
+                  <tr><td>FOCUS:</td><td>Android, Java/Kotlin, Data Science, Python Backend</td></tr>
+                  <tr><td>SYSTEMS:</td><td>Linux / Distributed Networks</td></tr>
+                </tbody>
               </table>
+              
+              <!-- Profile Networking Links -->
+              <div class="contact-links" style="margin-top: 25px;">
+                <a href="mailto:your.email@example.com" class="btn btn-primary">EMAIL</a>
+                <a href="https://github.com/Moe433" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GITHUB</a>
+                <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LINKEDIN</a>
+              </div>
             </div>
-            <!-- Expanded High-Performance 3D Geometric Engine Viewport -->
+
+            <!-- 3D Object Viewport Box -->
             <div class="canvas-viewport-container">
-              <canvas id="cubeCanvas" width="340" height="340"></canvas>
+              <canvas id="three-canvas"></canvas>
             </div>
           </div>
         </section>
 
-        <!-- Interactive Terminal Simulator -->
+        <!-- Right Side: Interactive Terminal Core -->
         <section class="panel-card">
-          <h2><span style="color: var(--accent-green);">&gt;</span> Command Line Interface</h2>
+          <h2><span style="color: #38BDF8;">&gt;</span> Terminal Core</h2>
           <div class="cli-wrapper">
-            <div class="cli-output" id="cli-display">
-              <p class="cli-text">Type <span class="accent-text" style="color: var(--accent-green);">help</span> to view available system scripts.</p>
+            <div class="cli-output" id="cli-output-window">
+              <div class="cli-text">M. Qudaih Shell v2026.07 initialized.</div>
+              <div class="cli-text">Type <span style="color: #4ADE80;">help</span> for a list of available system commands.</div>
             </div>
             <div class="cli-input-line">
-              <span class="prompt">qudaih@sys:~$&gt;</span>
-              <input type="text" id="cli-input" autofocus autocomplete="off" spellcheck="false">
+              <span class="prompt">$&gt;</span>
+              <input type="text" id="cli-input" autofocus autocomplete="off" spellcheck="false" placeholder="Enter command...">
             </div>
           </div>
         </section>
+
       </div>
     </div>
 
-    <!-- Contact Anchor Row -->
-    <header id="main-header" style="border-top: 1px dashed var(--border-slate); border-bottom: none; padding: 40px 0 0 0; margin-top: 40px; display: flex; flex-direction: column; gap: 20px;">
-      <div class="profile-info">
-        <p class="tagline" style="font-size: 0.95rem; color: var(--text-slate); margin-bottom: 0;">Direct patch panel links to request developer transcripts or source repository control access profiles.</p>
-      </div>
-      <div class="contact-links">
-        <a href="mailto:Qudaih@oakland.edu" class="btn btn-primary">Email Me</a>
-        <a href="https://www.linkedin.com/in/mohammed-qudaih-41b363401" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
-        <a href="https://github.com/Moe433" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
-      </div>
-    </header>
-
     <footer class="matrix-footer">
-      <div>SYS_REV: 2026.07 // STABLE_BUILD</div>
-      <div>SECURE INTERFACE SIGNED // APERIODIC LOGS</div>
+      <div>Revision: 2026.07 // Stable Core</div>
+      <div>Main Environment Online</div>
     </footer>
   </div>
 

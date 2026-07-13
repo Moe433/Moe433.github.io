@@ -1,31 +1,32 @@
-# Mohammed Qudaih // Software Engineer & Full-Stack Developer
+# Mohammed Qudaih // Software Engineer
 
-A high-performance portfolio interface highlighting software engineering modules, clean native systems architecture, and predictive computing projects. This environment acts as a central control console mapping operational frameworks and technical metrics.
+A terminal-themed portfolio built as a small control-console interface for my projects and skills, instead of a standard scrolling page.
 
-## 🛠️ Tech Stack & Domain Competencies
+## Tech Stack & Domain Competencies
 
-*   **Languages & Frameworks:** Java, Kotlin (Android Native, Jetpack Compose, Coroutines), Python (Data Science, ML Modeling), JavaScript (Vanilla ES6+).
-*   **Backend & Security:** Spring Boot, Spring Security, REST APIs, JSON Web Tokens (JWT) Stateless Authentication.
-*   **Data & Persistence:** Relational Database Infrastructure, SQL Query Optimization, PostgreSQL, JPA / Hibernate.
-*   **Infrastructure & Workflow:** Git Distributed Version Control, Linux/UNIX Environment Shell Scripting (Bash), CI/CD Core Lifecycle Concepts.
+* **Languages:** Java, Kotlin, Python, C++, C#, JavaScript, SQL
+* **Mobile:** Android (Java/Kotlin), REST API integration, Retrofit, Kotlin coroutines
+* **Data / ML:** Python, pandas, scikit-learn (classification and regression), feature engineering
+* **Backend & Web:** Node.js, Express.js, MySQL, RESTful services
+* **Infrastructure & IT:** Git/GitHub, Windows/Linux/macOS, Active Directory, SCCM, TCP/IP, DNS, VPN
 
-## 🌌 Core Portfolio Systems
+## Core Portfolio Projects
 
-1.  **Network Anomaly ML Engine:** A supervised machine learning workflow engineered in Python via Scikit-Learn and Pandas to detect and classify malicious traffic signatures with a 98.4% validation accuracy map.
-2.  **Android Blockchain Portal:** A responsive mobile utility leveraging native Kotlin, Jetpack Compose, and asynchronous StateFlow coroutine channels to stream real-time cryptocurrency ledger activity safely off the UI main thread.
-3.  **Distributed Gateway Auth System:** A backend security microservice deploying Java and Spring Boot to manage robust, tokenized endpoint routing and access tokens securely.
-4.  **Parametric 3D Graphic Canvas:** An interactive, high-density 3D Toroidal Vector Mesh rendering algorithm calculated natively on the client side using spatial coordinate projection matrices.
+1. **Crypto Viewer App** &mdash; Android app (Kotlin) streaming live prices from the CoinGecko REST API via Retrofit + coroutines, with a RecyclerView/DiffUtil list and a multi-screen list-detail-settings flow.
+2. **Cyber Threat Detection System** &mdash; Random Forest classifier trained on the UNSW-NB15 intrusion dataset (~257k records), 95.2% accuracy after feature engineering on protocol/service frequency and connection state.
+3. **Pizza Analytics Engine** &mdash; Async producer-consumer order pipeline (`asyncio.Queue`) feeding a demand forecasting layer built with pandas + scikit-learn, using a chronological train/test split and model comparison by holdout error.
 
-## 🚀 Live Environment Deployment
+## Live Environment Deployment
 
-The deployment pipeline is fully integrated with GitHub Pages. To clone the workspace and inspect the source code locally:
+Deployed via GitHub Pages. To clone and run locally:
 
 ```bash
-# Clone the repository node
-git clone [https://github.com/Moe433/Moe433.github.io.git](https://github.com/Moe433/Moe433.github.io.git)
+# Clone the repo
+git clone https://github.com/Moe433/Moe433.github.io.git
 
-# Enter the root directory
+# Enter the directory
 cd Moe433.github.io
 
-# Open the home terminal layout
+# Open the home page
 open index.html
+```

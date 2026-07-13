@@ -23,22 +23,22 @@
     <div id="content-mainframe">
       <section class="panel-card">
         <h2><span style="color: var(--accent-green);">&gt;</span> Project Index Matrix</h2>
-        <p class="subtitle">A listing of deployed production applications, open-source repositories, and technical experiments.</p>
+        <p class="subtitle">Three real builds, not filler &mdash; a mobile app, an ML classifier, and a data pipeline.</p>
 
         <div class="grid-3col-projects">
-          
+
           <!-- Project 01 -->
           <div class="project-spec-box">
             <div class="proj-header">
               <span class="proj-num">01 //</span>
               <h3 class="proj-title">Crypto Viewer App</h3>
             </div>
-            <p class="proj-desc">A clean terminal-inspired application for monitoring live cryptographic market movements and system data tokens.</p>
+            <p class="proj-desc">Android app that pulls live cryptocurrency prices from the CoinGecko REST API. Retrofit + Kotlin coroutines handle the async networking so the UI never blocks, with a RecyclerView/DiffUtil list, search, sorting, and a list &rarr; detail &rarr; settings navigation flow.</p>
             <table class="proj-mini-table">
-              <tr><td>TYPE</td><td>Market Matrix</td></tr>
-              <tr><td>STATUS</td><td>Production Stable</td></tr>
+              <tr><td>TYPE</td><td>Native Mobile</td></tr>
+              <tr><td>STATUS</td><td>Complete</td></tr>
             </table>
-            <span class="tech-tag tag-green">Kotlin / Java</span>
+            <span class="tech-tag tag-green">Kotlin / Android</span>
             <a href="https://github.com/Moe433/crypto-viewer-app" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="margin-top: 15px; text-align: center; font-size: 0.8rem; padding: 8px 16px;">
               &lt;/&gt; VIEW SOURCE
             </a>
@@ -50,12 +50,12 @@
               <span class="proj-num">02 //</span>
               <h3 class="proj-title">Cyber Threat Detection</h3>
             </div>
-            <p class="proj-desc">Distributed real-time security model optimized for anomaly ingestion and tracking packet threat profiles.</p>
+            <p class="proj-desc">Random Forest classifier trained on the UNSW-NB15 intrusion dataset (~257k network traffic records) to flag malicious activity. Full pipeline built end to end &mdash; cleaning, feature engineering off protocol/service frequency and connection state, training, and automated evaluation reporting. 95.2% accuracy on the held-out set.</p>
             <table class="proj-mini-table">
-              <tr><td>TYPE</td><td>Data Engine</td></tr>
-              <tr><td>STATUS</td><td>Optimizing</td></tr>
+              <tr><td>TYPE</td><td>ML / Data Engine</td></tr>
+              <tr><td>STATUS</td><td>Model Validated</td></tr>
             </table>
-            <span class="tech-tag tag-blue">Python / NumPy</span>
+            <span class="tech-tag tag-blue">Python / scikit-learn</span>
             <a href="https://github.com/Moe433/cyber-threat-detection-project" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="margin-top: 15px; text-align: center; font-size: 0.8rem; padding: 8px 16px;">
               &lt;/&gt; VIEW SOURCE
             </a>
@@ -67,12 +67,12 @@
               <span class="proj-num">03 //</span>
               <h3 class="proj-title">Pizza Analytics Engine</h3>
             </div>
-            <p class="proj-desc">Lightweight structured analytics array prototype engineered to parse dataset records and trends efficiently.</p>
+            <p class="proj-desc">Async producer-consumer order pipeline built on <code>asyncio.Queue</code>, feeding a demand forecasting layer. Engineers lag/rolling features in pandas, splits chronologically to avoid leaking future data into training, and compares Linear Regression against Random Forest &mdash; picking whichever wins on holdout error instead of assuming.</p>
             <table class="proj-mini-table">
-              <tr><td>TYPE</td><td>Core Protocol</td></tr>
-              <tr><td>STATUS</td><td>Archived Lab</td></tr>
+              <tr><td>TYPE</td><td>Async Pipeline &amp; Forecasting</td></tr>
+              <tr><td>STATUS</td><td>Actively Iterating</td></tr>
             </table>
-            <span class="tech-tag tag-amber">SQL / Data Metrics</span>
+            <span class="tech-tag tag-amber">Python / pandas + scikit-learn</span>
             <a href="https://github.com/Moe433/pizza_analytics_engine" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="margin-top: 15px; text-align: center; font-size: 0.8rem; padding: 8px 16px;">
               &lt;/&gt; VIEW SOURCE
             </a>
